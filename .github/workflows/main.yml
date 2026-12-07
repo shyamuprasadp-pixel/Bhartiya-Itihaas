@@ -64,5 +64,5 @@ jobs:
         if: always()
         with:
           name: app-debug-apk
-          path: app-build-output-apk-debug
+          path: app/build/outputs/apk/debug/
           retention-days: 30
